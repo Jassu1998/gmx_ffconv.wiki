@@ -20,3 +20,13 @@ optional arguments:
                         CSV file containing atom name equivalencies in both
                         force fields
 ```
+
+
+The usage of ffmap has been designed to be user-friendly, for example to find the mapping of DPPC between AMBER and CHARMM can be  obtained via the following command. 
+
+It should be noted here that ffmap does not require the file ending to be .itp, a .top file that contains the connectivity for a single molecule is also supported. 
+```bash
+gmx_ffconv ffmap -itp1 DPPC_AMBER.itp -itp2 DPPC_CHARMM.itp -name DPPC
+```
+
+The --consistent_naming flag requires a CSV file with a header containing 2 columns, the first column must be the atom names of interest in the first force field and the 2nd column should contain the equivalent names in the new force field.
