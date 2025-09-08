@@ -1,6 +1,6 @@
 The usage of ffmap is as follows:
 
-'''bash
+```bash
 usage: gmx_ffconv ffmap [-h] -itp1 ITP1 -itp2 ITP2 -name NAME [--duplicate]
                         [--all_mappings] [--validate]
                         [--consistent_naming CONSISTENT_NAMING]
@@ -19,4 +19,4 @@ optional arguments:
   --consistent_naming CONSISTENT_NAMING
                         CSV file containing atom name equivalencies in both
                         force fields
-'''
+```
